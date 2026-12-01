@@ -22,7 +22,7 @@ jobs:
         run: >
           dnf install -y --setopt=install_weak_deps=False
           gcc-c++ cmake ninja-build git pkgconf tar
-          alsa-lib-devel pipewire-jack-audio-connection-kit-devel
+          alsa-lib-devel pipewire-jack-audio-connection-kit-devel freetype-devel fontconfig-devel
       - uses: actions/checkout@v4
       - name: Configure
         run: cmake --preset release -DRMX_AUDIO_DEVICES=ON
@@ -39,7 +39,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Install dependencies
-        run: sudo apt-get update && sudo apt-get install -y ninja-build clang libasound2-dev libjack-jackd2-dev
+        run: sudo apt-get update && sudo apt-get install -y ninja-build clang libasound2-dev libjack-jackd2-dev libfreetype-dev libfontconfig1-dev
       - name: Configure
         run: cmake --preset release -DCMAKE_CXX_COMPILER=clang++ -DCMAKE_C_COMPILER=clang -DRMX_AUDIO_DEVICES=ON
       - name: Build
