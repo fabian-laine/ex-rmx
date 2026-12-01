@@ -1,0 +1,16 @@
+/build*/
+/out/
+/.cache/
+/.idea/
+/.vscode/
+/cmake-build-*/
+compile_commands.json
+CMakeUserPresets.json
+*.rmx-cache/
+# Model weights are never committed (see docs/separation.md)
+*.bin
+*.onnx
+*.th
+
+# Cockpit project documents (specs live there, not in the repo)
+/.cockpit/

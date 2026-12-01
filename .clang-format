@@ -1,0 +1,12 @@
+# SPDX-FileCopyrightText: 2026 ex-rmx contributors
+# SPDX-License-Identifier: AGPL-3.0-or-later
+BasedOnStyle: WebKit
+ColumnLimit: 120
+IndentWidth: 4
+NamespaceIndentation: None
+AllowShortFunctionsOnASingleLine: Inline
+BreakBeforeBraces: Custom
+BraceWrapping:
+  AfterFunction: true
+SortIncludes: CaseSensitive
+IncludeBlocks: Preserve
