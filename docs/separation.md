@@ -25,6 +25,12 @@ or takes `--model <file>`. The demucs.cpp README explains how to obtain or conve
 
 CPU only. On an 8-core desktop (i7-9700KF), a 20 s excerpt takes about 2.5 min on one thread; full tracks are split over up to 4 threads (~2 GB of RAM each). GPU inference is planned for M1.
 
-## Plan for free weights
+## Our own weights (in progress)
 
-Train ex·rmx's own separation model on audio with clear licenses (Creative Commons multitracks, contest stems released for this purpose, synthetic mixes from CC0 sample libraries) and publish weights under MIT or Apache-2.0 together with the training code and data list.
+`training/` trains the same 4-source HTDemucs architecture from scratch, only on
+data with clear licenses: a procedural electronic-music generator, Slakh2100
+(CC BY 4.0) for drums/bass/other, and CC BY / CC0 vocals (ccMixter a cappellas,
+VocalSet, LibriTTS-R). Exported files use the demucs.cpp format, so
+`rmx separate --model ggml-model-rmxsep-4s-f16.bin` works unchanged. The
+weights will be published with the training code, the exact data manifests and
+the full attribution list once their quality is measured. See `training/README.md`.

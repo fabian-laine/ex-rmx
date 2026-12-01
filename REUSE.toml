@@ -9,3 +9,13 @@ SPDX-License-Identifier = "AGPL-3.0-or-later"
 path = "CODE_OF_CONDUCT.md"
 SPDX-FileCopyrightText = "Contributor Covenant, https://www.contributor-covenant.org"
 SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = ["training/pyproject.toml", "training/.gitignore", "training/README.md", "training/scripts/*.sh"]
+SPDX-FileCopyrightText = "2026 ex-rmx contributors"
+SPDX-License-Identifier = "AGPL-3.0-or-later"
+
+[[annotations]]
+path = "training/rmxsep/third_party/demucs/**"
+SPDX-FileCopyrightText = "Meta Platforms, Inc. and affiliates"
+SPDX-License-Identifier = "MIT"
