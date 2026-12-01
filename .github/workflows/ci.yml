@@ -48,8 +48,8 @@ jobs:
         run: ctest --preset release
 
   macos:
-    name: macOS (Apple Silicon)
-    runs-on: macos-14
+    name: macOS
+    runs-on: macos-latest
     steps:
       - uses: actions/checkout@v4
       - name: Install dependencies

@@ -25,8 +25,12 @@ target_link_libraries(rmx_core
         juce::juce_audio_devices
         juce::juce_dsp
         signalsmith-stretch
-        juce::juce_recommended_config_flags
-        juce::juce_recommended_lto_flags)
+        juce::juce_recommended_config_flags)
+
+# Clang LTO objects need lld or the gold plugin; GNU ld cannot link them.
+if(NOT (CMAKE_CXX_COMPILER_ID MATCHES "Clang" AND CMAKE_SYSTEM_NAME STREQUAL "Linux"))
+    target_link_libraries(rmx_core PRIVATE juce::juce_recommended_lto_flags)
+endif()
 
 target_compile_definitions(rmx_core
     PRIVATE
